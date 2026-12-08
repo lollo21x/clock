@@ -88,7 +88,7 @@ function getSubjectIconSmall(subject) {
 const eventThemes = {
     natale: {
         name: 'natale',
-        desktopImage: 'https://res.cloudinary.com/dk0f2y0hu/image/upload/v1763217481/christmas-desktop_wel7lu.png',
+        desktopImage: 'https://res.cloudinary.com/dk0f2y0hu/image/upload/v1796740792/Sfondo_natalizio_rosso_con_decorazioni_luccicanti_oekg5u.png',
         mobileImage: 'https://res.cloudinary.com/dk0f2y0hu/image/upload/v1763217481/christmas-mobile_mrhqra.png',
         clockColor: '#ffffff',
         dateColor: '#ffffff',
